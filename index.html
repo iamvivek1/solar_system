@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Solar System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div id="ui-container">
+        <div id="controls">
+            <button id="play-pause" title="Play/Pause"><i class="material-icons">play_arrow</i></button>
+            <button id="speed-down" title="Slower"><i class="material-icons">remove</i></button>
+            <span id="speed-display">1x</span>
+            <button id="speed-up" title="Faster"><i class="material-icons">add</i></button>
+            <button id="toggle-paths" title="Toggle Orbits"><i class="material-icons">timeline</i></button>
+            <button id="toggle-labels" title="Toggle Labels"><i class="material-icons">text_fields</i></button>
+            <button id="toggle-vectors" title="Toggle Vectors"><i class="material-icons">arrow_forward</i></button>
+            <button id="help-btn" title="Help"><i class="material-icons">help_outline</i></button>
+        </div>
+        <div id="search-container">
+            <input type="text" id="search-planet" placeholder="Search planet...">
+            <button id="search-btn"><i class="material-icons">search</i></button>
+        </div>
+        <div id="planet-details">
+            <div class="close-btn">&times;</div>
+            <h2 id="planet-name"></h2>
+            <div id="planet-image"></div>
+            <div id="planet-info"></div>
+        </div>
+    </div>
+    <div id="tutorial" class="modal">
+        <div class="modal-content">
+            <h2>Solar System Controls</h2>
+            <div class="tutorial-content">
+                <div class="tutorial-item">
+                    <i class="material-icons">mouse</i>
+                    <span>Click on planets to see details</span>
+                </div>
+                <div class="tutorial-item">
+                    <i class="material-icons">mouse</i>
+                    <span>Scroll to zoom in/out</span>
+                </div>
+                <div class="tutorial-item">
+                    <i class="material-icons">open_with</i>
+                    <span>Click and drag to rotate view</span>
+                </div>
+                <div class="tutorial-item">
+                    <i class="material-icons">keyboard</i>
+                    <span>Use WASD keys to move around</span>
+                </div>
+            </div>
+            <button id="close-tutorial">Got it!</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
